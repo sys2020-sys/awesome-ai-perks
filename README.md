@@ -62,5 +62,6 @@ For live model rankings, open-source trending picks, and bilingual AI updates:
 - [Model Leaderboard](https://radar.aitoolnet.com/leaderboard)
 - [Open-Source GitHub Picks](https://radar.aitoolnet.com/github)
 - [US vs China AI Tracking](https://radar.aitoolnet.com/us-vs-china-ai)
+- [Startup Credit Checker](https://creditable.vc/startup-credit-checker) — Compare AI and cloud program eligibility, referral requirements and renewal terms against official sources.
 
 Contributions and status corrections are welcome via Pull Requests!
